@@ -34,11 +34,13 @@ Existem várias armas disponíveis em Free Fire, incluindo rifles de assalto, ri
 
 ## Patentes
 ![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
-![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
-![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
-![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
-![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
-![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
+![Prata](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/prata.png)
+![Ouro](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/ouro.png)
+![Platina](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/platina.png)
+![Diamante](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/diamante.png)
+![Mestre](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/mestre.png)
+![Elite](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/elite.png)
+![Desafiante](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/desafiante.png)
 
 ## Links Úteis
 
