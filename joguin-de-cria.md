@@ -20,3 +20,33 @@ Diferente da maioria esmagadora dos RPGs, Elden Ring não traz muitas cutscenes 
 Assim como em Dark Souls e [Bloodborne](https://www.theenemy.com.br/social/bloodborne-desenho-animado-video-fa), a história daquele mundo está pulverizada por todo o jogo, na descrição dos itens, em conversas despretensiosas com NPCs, ou diálogos com os próprios chefes, antes, durante – e em alguns casos – depois das lutas.
 
 ![elden gif](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/gif1.gif)
+
+#Classes
+
+O sistema de criação de personagens e progressão também é praticamente o mesmo que o da série Dark Souls. Por outro lado, uma diferença crucial é que a interface para troca de equipamentos foi simplificada e não traz indicativos dos atributos que melhoram ou pioram entre os itens. Sendo assim, é preciso estar mais atento quando encontrar uma armadura com um visual melhor. Não é mais tão simples identificar se ela representa uma melhoria em sua build.
+
+O jogo oferece dez classes de personagens, com seus pontos fortes, fracos, além de propostas diferentes:
+
+Astrólogo
+
+Bandido
+
+Confessor
+
+Guerreiro
+
+Herói
+
+Miserável
+
+Prisioneiro
+
+Profeta
+
+Samurai
+
+Vagabundo
+
+Naturalmente, cada classe começa com distribuições diferentes de atributos, favorecendo alguns estilos de jogo, ao menos nos primeiros níveis. Com isso, é possível ter uma noção da melhor forma de progredir para manter a identidade de seu personagem.
+
+![elden ring](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/classes.jpg)
