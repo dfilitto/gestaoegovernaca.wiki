@@ -19,4 +19,4 @@ Diferente da maioria esmagadora dos RPGs, Elden Ring não traz muitas cutscenes 
 
 Assim como em Dark Souls e [Bloodborne](https://www.theenemy.com.br/social/bloodborne-desenho-animado-video-fa), a história daquele mundo está pulverizada por todo o jogo, na descrição dos itens, em conversas despretensiosas com NPCs, ou diálogos com os próprios chefes, antes, durante – e em alguns casos – depois das lutas.
 
-![elden ring](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/gif1.jpg)
+![elden gif](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/gif1.gif)
