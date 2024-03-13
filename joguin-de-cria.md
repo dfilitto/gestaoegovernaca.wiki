@@ -16,3 +16,7 @@ Uma das maiores surpresas é que o novo jogo tem a participação de George R. R
 George R. R. Martin, no entanto, teve um envolvimento bem menor do que o esperado, atuando apenas na criação da mitologia e eventos que antecedem a história de Elden Ring. Dessa forma, Miyazaki ainda é a mente por trás da narrativa indireta do RPG, seguindo o mesmo formato inusitado de contar histórias, já conhecido pelos fãs dos outros jogos do diretor.
 
 Diferente da maioria esmagadora dos RPGs, Elden Ring não traz muitas cutscenes ou cenas pré-renderizadas com diálogos extensos. O fio narrativo conduz o jogador pelas Terras Intermédias (Midlands) é muito mais indireto e sutil.
+
+Assim como em Dark Souls e [Bloodborne](https://www.theenemy.com.br/social/bloodborne-desenho-animado-video-fa), a história daquele mundo está pulverizada por todo o jogo, na descrição dos itens, em conversas despretensiosas com NPCs, ou diálogos com os próprios chefes, antes, durante – e em alguns casos – depois das lutas.
+
+![elden ring](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/gif1.png)
