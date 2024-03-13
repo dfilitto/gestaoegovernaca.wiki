@@ -42,7 +42,7 @@ Existem várias armas disponíveis em Free Fire, incluindo rifles de assalto, ri
 ![Elite](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/elite.png)
 ![Desafiante](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/desafiante.png)
 
-## Links Úteis
+# Links Úteis
 
 - [Site Oficial do Free Fire](https://www.freefire.com/)
 - [Guia de Iniciantes do Free Fire](https://www.freefire.com/news/pt_br/free-fire-guia-para-iniciantes)
