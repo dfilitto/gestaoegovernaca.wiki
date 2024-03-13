@@ -1,0 +1,1 @@
+Página direcionada para criticar jogo online
