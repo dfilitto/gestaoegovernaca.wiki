@@ -27,26 +27,32 @@ O sistema de criação de personagens e progressão também é praticamente o me
 
 O jogo oferece dez classes de personagens, com seus pontos fortes, fracos, além de propostas diferentes:
 
-Astrólogo
-
-Bandido
-
-Confessor
-
-Guerreiro
-
-Herói
-
-Miserável
-
-Prisioneiro
-
-Profeta
-
-Samurai
-
-Vagabundo
+- Astrólogo
+- Bandido
+- Confessor
+- Guerreiro
+- Herói
+- Miserável
+- Prisioneiro
+- Profeta
+- Samurai
+- Vagabundo
 
 Naturalmente, cada classe começa com distribuições diferentes de atributos, favorecendo alguns estilos de jogo, ao menos nos primeiros níveis. Com isso, é possível ter uma noção da melhor forma de progredir para manter a identidade de seu personagem.
 
 ![elden ring](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/classes.jpg)
+
+Uma curiosidade do jogo é a classe Miserável. Nela, os atributos iniciais são distribuídos igualmente, e cabe ao jogador decidir qual caminho trilhar. É importante ressaltar que Elden Ring ainda é um jogo de Miyazaki, e um equilíbrio absoluto pode representar que seu personagem não terá um bom desempenho no começo.
+
+### Atributos
+
+O sistema de atributos em Elden Ring também se assemelha ao de Dark Souls e Bloodborne e apresenta oito tipos principais:
+
+- Vitalidade (Saúde/Vida)
+- Mente (Quantidade de PF – a mana do jogo)
+- Tenacidade (Vigor/Estamina)
+- Força (Utilizar equipamentos pesados, dano físico, etc)
+- Destreza (Capacidade de usar armas avançadas)
+- Inteligência (necessária para Feitiços Pedrilhantes – magias arcanas)
+- Fé (necessária para Encantamentos Sagrados – magias divinas)
+- Arcano (melhora descoberta, defesa sagrada e vitalidade)
