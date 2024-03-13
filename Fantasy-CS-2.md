@@ -2,4 +2,4 @@
 
 ## Minha primeira escolha
 
-[Major Simulator](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/simu.png)
+![Major Simulator](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/simu.png)
