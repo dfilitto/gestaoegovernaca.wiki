@@ -1,5 +1,7 @@
 # Minha escolha no fantasy
 
-## Minha primeira escolha
+##Fantasy Simulator
 
 ![Major Simulator](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/simu.png)
+
+## Minha primeira escolha
