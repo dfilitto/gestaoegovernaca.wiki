@@ -1,4 +1,4 @@
-# Free Fire Wiki
+# Free Fire
 
 Bem-vindo à Wiki do Free Fire! Esta página fornece informações básicas sobre o popular jogo de battle royale.
 
