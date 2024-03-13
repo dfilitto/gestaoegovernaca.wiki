@@ -8,3 +8,7 @@ A Ordem Dourada foi quebrada.
 Nas Terras Intermédias, governadas pela Rainha Marika, o Elden Ring, a fonte da Térvore, foi destruído. Os semideuses filhos de Marika reivindicaram os fragmentos conhecidos como Grandes Runas, e essa incrível força recém-descoberta desencadeou uma guerra: a Ruptura. E agora o poder será dado aos Maculados, que foram rejeitados e exilados das Terras Intermédias. Com mortos que ainda vivem e uma graça há muito perdida, siga o caminho para as Terras Intermédias, atravessando o mar nebuloso, para chegar até o Elden Ring e se tornar o Elden Lord.
 
 ### Introdução
+
+[Elden Ring](https://www.theenemy.com.br/social/criticas/review-elden-ring) é o jogo mais recente da FromSoftware e, possivelmente, a [evolução natural da franquia](https://www.theenemy.com.br/pc/elden-ring-entrevista-hidetaka-miyazaki-george-rr-martin-mitologia-lore-jogabilidade-from-software) Dark Souls. Com direção e roteiro de [Hidetaka Miyazaki](https://www.theenemy.com.br/pc/elden-ring-criador-morre-normal), idealizador da série Souls, o RPG de ação começou a ser desenvolvido em 2017, mas só foi anunciado oficialmente durante a conferência do Xbox na E3 2019.
+
+Uma das maiores surpresas é que o novo jogo tem a participação de George R. R. Martin, criador da saga As Crônicas de Gelo e Fogo. A notícia foi recebida com tom de desespero pelos fãs dos livros, já que assumiram que o autor trabalharia na concepção do roteiro para o jogo, adiando ainda mais o lançamento dos livros restantes para a conclusão de sua série de livros.
