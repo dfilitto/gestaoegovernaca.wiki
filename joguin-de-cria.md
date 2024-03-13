@@ -9,6 +9,10 @@ Nas Terras Intermédias, governadas pela Rainha Marika, o Elden Ring, a fonte da
 
 ### Introdução
 
-[Elden Ring](https://www.theenemy.com.br/social/criticas/review-elden-ring) é o jogo mais recente da FromSoftware e, possivelmente, a [evolução natural da franquia](https://www.theenemy.com.br/pc/elden-ring-entrevista-hidetaka-miyazaki-george-rr-martin-mitologia-lore-jogabilidade-from-software) Dark Souls. Com direção e roteiro de [Hidetaka Miyazaki](https://www.theenemy.com.br/pc/elden-ring-criador-morre-normal), idealizador da série Souls, o RPG de ação começou a ser desenvolvido em 2017, mas só foi anunciado oficialmente durante a conferência do Xbox na E3 2019.
+Elden Ring é o jogo mais recente da FromSoftware e, possivelmente, a evolução natural da franquia Dark Souls. Com direção e roteiro de [Hidetaka Miyazaki](https://www.theenemy.com.br/pc/elden-ring-criador-morre-normal), idealizador da série Souls, o RPG de ação começou a ser desenvolvido em 2017, mas só foi anunciado oficialmente durante a conferência do Xbox na E3 2019.
 
 Uma das maiores surpresas é que o novo jogo tem a participação de George R. R. Martin, criador da saga As Crônicas de Gelo e Fogo. A notícia foi recebida com tom de desespero pelos fãs dos livros, já que assumiram que o autor trabalharia na concepção do roteiro para o jogo, adiando ainda mais o lançamento dos livros restantes para a conclusão de sua série de livros.
+
+George R. R. Martin, no entanto, teve um envolvimento bem menor do que o esperado, atuando apenas na criação da mitologia e eventos que antecedem a história de Elden Ring. Dessa forma, Miyazaki ainda é a mente por trás da narrativa indireta do RPG, seguindo o mesmo formato inusitado de contar histórias, já conhecido pelos fãs dos outros jogos do diretor.
+
+Diferente da maioria esmagadora dos RPGs, Elden Ring não traz muitas cutscenes ou cenas pré-renderizadas com diálogos extensos. O fio narrativo conduz o jogador pelas Terras Intermédias (Midlands) é muito mais indireto e sutil.
