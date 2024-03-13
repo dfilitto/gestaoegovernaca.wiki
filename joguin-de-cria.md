@@ -21,7 +21,7 @@ Assim como em Dark Souls e [Bloodborne](https://www.theenemy.com.br/social/blood
 
 ![elden gif](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/gif1.gif)
 
-#Classes
+### Classes
 
 O sistema de criação de personagens e progressão também é praticamente o mesmo que o da série Dark Souls. Por outro lado, uma diferença crucial é que a interface para troca de equipamentos foi simplificada e não traz indicativos dos atributos que melhoram ou pioram entre os itens. Sendo assim, é preciso estar mais atento quando encontrar uma armadura com um visual melhor. Não é mais tão simples identificar se ela representa uma melhoria em sua build.
 
