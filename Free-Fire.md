@@ -16,7 +16,7 @@ Free Fire oferece vários modos de jogo, incluindo:
 - **Contra Squad**: Um modo de equipe onde duas equipes de quatro jogadores competem entre si.
 - **Rampage**: Um modo frenético onde os jogadores lutam contra hordas de zumbis.
 
-## Personagens
+# Personagens
 
 Free Fire apresenta uma variedade de personagens únicos, cada um com habilidades especiais. Alguns dos personagens incluem:
 
@@ -24,7 +24,7 @@ Free Fire apresenta uma variedade de personagens únicos, cada um com habilidade
 - **Alok**: Um DJ que pode fornecer cura contínua para sua equipe.
 - **Kla**: Um soldado que pode reduzir danos de balas na cabeça.
 
-## Armas
+# Armas
 
 Existem várias armas disponíveis em Free Fire, incluindo rifles de assalto, rifles sniper, metralhadoras e muito mais. Algumas das armas populares incluem:
 
