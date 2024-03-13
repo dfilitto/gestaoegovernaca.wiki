@@ -6,4 +6,4 @@
 
 ## Minha primeira escolha
 
-![fantasy](blob:https://imgur.com/f92229a7-a2f6-483d-a760-ffa684d1b043)
+![fantasy](https://imgur.com/7E7HUec)
