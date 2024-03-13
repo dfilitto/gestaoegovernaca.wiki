@@ -1,1 +1,1 @@
-Página direcionada para criticar jogo online
+## Aqui você vai conhecer a história do jogo mais badalado de 2022
