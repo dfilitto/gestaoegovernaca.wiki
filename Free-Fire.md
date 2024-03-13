@@ -32,6 +32,14 @@ Existem várias armas disponíveis em Free Fire, incluindo rifles de assalto, ri
 - **AWM**: Um rifle sniper capaz de abater inimigos com um único tiro na cabeça.
 - **M1014**: Uma espingarda automática que é devastadora em combate de curto alcance.
 
+## Patentes
+![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
+![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
+![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
+![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
+![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
+![Bronze](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/Bronze.png)
+
 ## Links Úteis
 
 - [Site Oficial do Free Fire](https://www.freefire.com/)
