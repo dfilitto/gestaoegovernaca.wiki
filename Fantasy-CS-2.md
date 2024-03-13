@@ -1,6 +1,6 @@
 # Minha escolha no fantasy
 
-##Fantasy Simulator
+## Fantasy Simulator
 
 ![Major Simulator](https://github.com/dfilitto/gestaoegovernaca/blob/main/imagens/simu.png)
 
